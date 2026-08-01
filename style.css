@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: rgb(78, 152, 78);
+    display: flex;
+    justify-content: center;
+}
+.outer{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    width: 380px;
+    height: 380px;
+    padding: 20px;
+}
+.inner{
+    width: 100px;
+    height: 100px;
+    margin-left: 10px;
+    margin-right: 10px;
+    background-color: rgb(220, 220, 109);
+    border-radius:1rem;
+    box-shadow: 5px 5px rgba(0, 0, 0, 0.2);
+    font-size: 5rem;
+    color: brown;
+}
+#btn1,#btn4,#btn7{
+    margin-left: 20px;
+}
+#btn3,#btn6,#btn9{
+    margin-right: 20px;
+}
+.reset_btn{
+    width: 150px;
+    height: 50px;
+    font-size: 2rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    border-radius: .5rem;
+    background-color: floralwhite;
+}
+.msg_winner{
+    height: 50px;
+    width: 350px;
+    background-color: floralwhite;
+    font-size: 2rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    border-radius: .5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+.hide{
+    visibility: hidden;
+}
+.popup{
+    width: 450px;
+    height: 300px;
+    background-color: rgb(255, 255, 255);
+    border-radius: .5rem;
+    font-size: 2rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 200px;
+    box-shadow: 5px 5px rgba(0, 0, 0, 0.2);
+}
+.close_btn{
+    width: 25px;
+    height: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    border-radius: .2rem;
+    position: absolute;
+    top: 20px;
+    right: 20px;  
+}
